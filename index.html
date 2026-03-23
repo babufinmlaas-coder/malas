@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>ملاس - تاكسي السودان (Prototype)</title>
+    <link rel="stylesheet" href="./styles-v2.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">م</span>
+          <span class="brand-name">ملاس</span>
+        </div>
+
+        <div class="topbar-right">
+          <div id="userBadge" class="user-badge" aria-live="polite"></div>
+          <nav class="nav" aria-label="التنقل">
+            <button class="nav-link" data-nav="#/" type="button">الرئيسية</button>
+            <button class="nav-link" data-nav="#/customer" type="button">العميل</button>
+            <button class="nav-link" data-nav="#/driver" type="button">السائق</button>
+            <button class="nav-link" data-nav="#/admin" type="button">الإدارة</button>
+          </nav>
+        </div>
+      </header>
+
+      <main class="main">
+        <section id="viewRoot" class="view-root" aria-live="polite"></section>
+      </main>
+
+      <nav class="bottom-nav" aria-label="التنقل في الموبايل">
+        <button class="bottom-nav-link" data-nav="#/" type="button">الرئيسية</button>
+        <button class="bottom-nav-link" data-nav="#/customer" type="button">عميل</button>
+        <button class="bottom-nav-link" data-nav="#/driver" type="button">سائق</button>
+        <button class="bottom-nav-link" data-nav="#/admin" type="button">إدارة</button>
+      </nav>
+
+      <footer class="footer">
+        <div class="footer-inner">
+          <span>Prototype تجريبي بالكامل (بدون سيرفر).</span>
+          <span class="dot">•</span>
+          <button id="resetDemoBtn" class="link-btn" type="button">إعادة ضبط بيانات التجربة</button>
+        </div>
+      </footer>
+    </div>
+
+    <dialog id="toastDialog" class="toast-dialog">
+      <div class="toast">
+        <div class="toast-title" id="toastTitle">تم</div>
+        <div class="toast-body" id="toastBody"></div>
+      </div>
+    </dialog>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
+
